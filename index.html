@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Analyse experte des bases de données</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Analyse Architecturale des Bases de Données</h1>
+        <p>Décision stratégique entre MySQL, SQLite et MongoDB</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>Introduction </h2>
+            <p>
+                Le choix d’une base de données constitue une décision d’architecture majeure. Un ingénieur expérimenté ne sélectionne jamais une technologie pour sa popularité mais pour son adéquation avec les contraintes réelles du système. Structure des données, charge utilisateur, évolutivité, cohérence et infrastructure déterminent la solution optimale. Ainsi, choisir une base revient à anticiper le comportement futur de l’application plutôt qu’à résoudre uniquement un besoin immédiat.
+            </p>
+        </section>
+
+        <section>
+            <h2>Variables décisionnelles critiques</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <h3>Structure</h3>
+                    <p>Données fixes ou évolutives ? Schéma rigide ou flexible ?</p>
+                </div>
+
+                <div class="card">
+                    <h3>Charge</h3>
+                    <p>Nombre d’utilisateurs simultanés et fréquence d’écriture.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Scalabilité</h3>
+                    <p>Capacité du système à supporter la croissance.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Cohérence</h3>
+                    <p>Niveau de fiabilité requis pour les données critiques.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Infrastructure</h3>
+                    <p>Architecture locale, serveur ou distribuée.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>MySQL — Fiabilité transactionnelle</h2>
+            <p>
+                MySQL s’impose dans les systèmes nécessitant une cohérence stricte et des relations complexes. Son moteur transactionnel garantit l’intégrité des opérations même en cas de panne, ce qui en fait un choix privilégié pour les environnements financiers, administratifs ou logistiques. Son optimiseur de requêtes permet également de traiter efficacement des jointures complexes sur de grandes bases structurées.
+            </p>
+
+            <div class="highlight">
+                Choix expert : utiliser MySQL lorsque la fiabilité et la cohérence sont plus importantes que la flexibilité du modèle.
+            </div>
+        </section>
+
+        <section>
+            <h2>SQLite — Performance locale immédiate</h2>
+            <p>
+                SQLite adopte une approche minimaliste : aucune installation serveur, aucune configuration réseau, et un stockage dans un fichier unique. Cette architecture supprime les latences réseau et offre des performances de lecture extrêmement rapides. Elle est idéale pour les applications mobiles, embarquées ou hors ligne. Cependant, son modèle limite les écritures concurrentes et ne convient pas aux systèmes fortement distribués.
+            </p>
+
+            <div class="highlight">
+                Choix expert : privilégier SQLite lorsque la simplicité, la rapidité locale et l’autonomie hors ligne sont prioritaires.
+            </div>
+        </section>
+
+        <section>
+            <h2>MongoDB — Scalabilité et flexibilité</h2>
+            <p>
+                MongoDB est conçu pour les systèmes à forte croissance et aux structures de données variables. Son modèle orienté documents permet d’intégrer directement des objets complexes sans normalisation rigide. Grâce à son architecture distribuée native, il supporte efficacement les charges massives et les applications évolutives comme les plateformes sociales ou les systèmes analytiques.
+            </p>
+
+            <div class="highlight">
+                Choix expert : utiliser MongoDB lorsque le schéma de données évolue fréquemment et que la montée en charge est critique.
+            </div>
+        </section>
+
+        <section>
+            <h2>Approche professionnelle moderne</h2>
+            <p>
+                Les architectures logicielles avancées utilisent rarement une seule base de données. Les systèmes performants combinent plusieurs moteurs afin d’exploiter leurs forces respectives. Cette stratégie permet d’optimiser chaque composant indépendamment : transactions sécurisées, stockage flexible, cache rapide ou synchronisation locale. Cette approche démontre une compréhension mature de l’ingénierie logicielle et reflète les pratiques réelles utilisées en production.
+            </p>
+        </section>
+
+        <section>
+            <h2>Conclusion stratégique</h2>
+            <p>
+                MySQL, SQLite et MongoDB ne sont pas des concurrents directs mais des outils spécialisés. L’expertise consiste à identifier le moteur qui correspond précisément aux contraintes d’un module donné. La base de données n’est pas simplement un espace de stockage : elle influence l’architecture, la performance et la capacité d’évolution d’un système logiciel. Un choix réfléchi permet d’éviter des limitations futures et constitue l’un des fondements d’une conception technique solide.
+            </p>
+
+            <div class="highlight">
+                Une base de données n’est pas un choix technologique. C’est une décision d’architecture.
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        Analyse technique — Architecture des systèmes de données
+    </footer>
+
+</body>
+</html>
